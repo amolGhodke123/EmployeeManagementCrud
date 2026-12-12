@@ -14,6 +14,8 @@ namespace EmployeeManagement_API.Controllers
     //[Authorize]
     public class EmployeeController : ControllerBase
     {
+
+        //First git commit on new branch
         private readonly IEmployeeService employeeService;
         private readonly ILogger<EmployeeController> logger;
         public EmployeeController(IEmployeeService employeeService, ILogger<EmployeeController> logger)
